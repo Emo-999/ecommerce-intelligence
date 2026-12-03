@@ -1,9 +1,9 @@
 ﻿vendor,days_tracked,days_degraded,max_incidents_30d,max_downtime_30d_min,entry_eur_first,entry_eur_last,entry_eur_change,plan_price_changes,videos_30d_last
-BigCommerce,1,0,8,1429.4,,,,0,0
-CloudCart,1,0,1,2.0,,,,0,0
-Ecwid,1,0,0,0,5.0,5.0,,0,0
-Shift4Shop,1,1,0,0,35.67,35.67,,0,0
-Shopify,1,0,1,53.2,27.0,27.0,,0,1
-Squarespace,1,0,0,0,,,,0,0
-Wix,1,0,1,9.2,14.79,14.79,,0,13
-WooCommerce,1,0,0,0,,,,0,0
+BigCommerce,2,0,8,1429.4,,,,0,0
+CloudCart,2,0,1,2.0,,,,0,0
+Ecwid,2,0,0,0,5.0,5.0,0.0,0,0
+Shift4Shop,2,2,0,0,35.67,35.67,0.0,0,0
+Shopify,2,0,1,53.2,27.0,27.0,0.0,0,1
+Squarespace,2,0,0,0,,,,0,0
+Wix,2,0,1,9.2,14.79,14.79,0.0,0,15
+WooCommerce,2,0,0,0,,,,0,0
