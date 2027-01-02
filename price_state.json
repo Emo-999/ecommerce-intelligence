@@ -19,7 +19,7 @@
       "$1,499",
       "$33,333"
     ],
-    "checked": "2027-01-01T14:59:17"
+    "checked": "2027-01-02T13:32:17"
   },
   "https://www.ecwid.com/pricing": {
     "name": "Ecwid",
@@ -33,7 +33,7 @@
       "6399€",
       "7799€"
     ],
-    "checked": "2027-01-01T14:59:17"
+    "checked": "2027-01-02T13:32:17"
   },
   "https://www.shopify.com/bg/pricing": {
     "name": "Shopify",
@@ -65,7 +65,7 @@
       "8500€",
       "190,00€"
     ],
-    "checked": "2027-01-01T14:59:17"
+    "checked": "2027-01-02T13:32:17"
   },
   "https://www.squarespace.com/pricing": {
     "name": "Squarespace",
@@ -83,7 +83,7 @@
       "$0.99",
       "$10.00"
     ],
-    "checked": "2027-01-01T14:59:17"
+    "checked": "2027-01-02T13:32:17"
   },
   "https://www.shift4shop.com/pricing.htm": {
     "name": "Shift4Shop",
@@ -94,7 +94,7 @@
       "$299",
       "$2,000"
     ],
-    "checked": "2027-01-01T14:59:17"
+    "checked": "2027-01-02T13:32:17"
   },
   "https://www.wix.com/plans": {
     "name": "Wix eCommerce",
@@ -105,7 +105,7 @@
       "$39",
       "$159"
     ],
-    "checked": "2027-01-01T14:59:17"
+    "checked": "2027-01-02T13:32:17"
   },
   "_plans": {
     "vendors": {
@@ -240,6 +240,6 @@
         ]
       }
     },
-    "checked": "2027-01-01T14:59:20"
+    "checked": "2027-01-02T13:32:21"
   }
 }
